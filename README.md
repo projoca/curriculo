@@ -1,29 +1,41 @@
- Olá, eu sou o Joilton!
-🚀 Desenvolvedor em Transição de Carreira
-👨‍💻 Sobre mim:
+# Currículo - Joilton Cabral Araújo
 
-🎓 Bacharel em Ciência da Computação (UNINORTE - 2022)
-⚡ 25 anos de experiência em TI e suporte técnico
-🔄 Em transição para desenvolvimento de software
-🛠️ Conhecimento prático em hardware
-📚 Constante aprendizado e prática diária
-📊 Estatísticas do GitHub
-Linguagens mais usadas Estatísticas Gerais
+## 👤 Informações Pessoais
+- Nome: Joilton Cabral Araújo
+- Cargo atual: Customer Engineer I - NCR Atleos
+- E-mail: [seuemail@email.com]
+- LinkedIn: [linkedin.com/in/seuusuario](https://linkedin.com/in/seuusuario)
+- GitHub: [github.com/seuusuario](https://github.com/seuusuario)
 
-🛠️ Tecnologias e Ferramentas
-Estou Aprendendo:
-Java - Java
-SQL - SQL
-Git - Git
-HTML/CSS - HTML
-📜 Cursos e Certificações
-Certificação de Java Básico - Alura
-Curso de SQL com Consultas Avançadas - Digital Innovation One
-Introdução ao Git e GitHub - Udemy
-💡 Objetivo
-"Ao migrar da área técnica para o desenvolvimento de software, meu objetivo é construir soluções que integrem minhas experiências em TI com minha paixão pela programação. Cada commit representa um passo na jornada de aprendizado e inovação!"
+---
 
-📫 Conecte-se Comigo
-📧 Email: jolitoncabral@gmail.com
-💼 LinkedIn: linkedin.com/in/joliton
-🏢 Atualmente: Customer Engineer I na NCR Atleos
+## 🎯 Resumo Profissional
+Graduado em Ciência da Computação, com base sólida em lógica de programação, algoritmos, estrutura de dados e programação orientada a objetos.  
+Possui conhecimentos em desenvolvimento de software, com facilidade de adaptação a diferentes linguagens, frameworks e tecnologias.  
+
+Atualmente atua como **Customer Engineer I na NCR Atleos**, prestando suporte técnico em ambientes críticos de automação bancária.  
+Busca transição de carreira para a área de **Desenvolvimento de Software Júnior**.
+
+---
+
+## 🛠️ Conhecimentos Técnicos
+- Lógica de Programação  
+- Algoritmos e Estrutura de Dados  
+- Programação Orientada a Objetos  
+- Desenvolvimento de Software (nível júnior)  
+- SQL (básico)  
+- Versionamento de Código (conceitos)  
+- Sistemas Operacionais: Windows e Linux  
+
+---
+
+## 💼 Experiência Profissional
+**Customer Engineer I** – NCR Atleos (2021 – Atual)  
+Atuação em suporte técnico em ambientes críticos de automação bancária.
+
+---
+
+## 🎓 Formação Acadêmica
+**Bacharelado em Ciência da Computação** – UNINORTE (2022)
+
+---
